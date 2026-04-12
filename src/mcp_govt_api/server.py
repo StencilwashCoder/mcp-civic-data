@@ -19,6 +19,7 @@ mcp = FastMCP(
 - NASA FIRMS (active wildfire detection)
 - NOAA Space Weather (solar wind, flares, geomagnetic storms)
 - CISA (cybersecurity advisories, known exploited vulnerabilities, alerts)
+- NREL (EV charging stations, alternative fuel stations)
 """,
 )
 
@@ -43,3 +44,4 @@ from mcp_govt_api.tools import earthquakes  # noqa: E402, F401
 from mcp_govt_api.tools import firms  # noqa: E402, F401
 from mcp_govt_api.tools import space_weather  # noqa: E402, F401
 from mcp_govt_api.tools import cisa  # noqa: E402, F401
+from mcp_govt_api.tools import nrel  # noqa: E402, F401
